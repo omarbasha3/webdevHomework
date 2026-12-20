@@ -1,0 +1,128 @@
+body {
+    background-color: #252525;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #e1b37c;
+}
+
+nav {
+    background-color: #181818;
+    padding: 14px;
+    text-align: left;
+}
+
+nav a {
+    color: #eeeeee;
+    display: inline-block;
+    margin: 4px 15px 4px 0;
+    font-size: 14px;
+}
+
+nav a:hover, nav .active {
+    color: #e1b37c;
+}
+
+a {
+    color: #e1b37c;
+}
+
+article {
+    max-width: 1000px;
+    min-height: 240px;
+    padding: 10px 0;
+}
+
+article h1, article h2 {
+    font-family: Georgia, serif;
+}
+
+article p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+article table {
+    width: 100%;
+}
+
+article tr {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+}
+
+article td {
+    padding: 10px 15px 10px 0;
+}
+
+article img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+
+mark {
+    background-color: transparent;
+    color: #e1b37c;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #555;
+}
+
+footer {
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+pre {
+    white-space: pre-wrap;
+}
+
+form td {
+    padding: 8px;
+}
+
+input, select, textarea, button {
+    font-size: 14px;
+    max-width: 100%;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Dark/light mode example */
+.mode_switch {
+    background-color: white;
+    color: #222;
+}
+
+.mode_switch a,
+.mode_switch mark,
+.mode_switch header h1 {
+    color: #98521d;
+}
+
+.mode_switch nav {
+    background-color: #eeeeee;
+}
+
+@media (max-width: 700px) {
+    body {
+        margin: 15px;
+    }
+
+    article tr {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+
+    <meta charset="utf-8" />
+    <meta name="description" content="Alican Alışır Personal Web Site" />
+
+    <style>
+        body {
+            padding: 30px;
+            background-color: #1c1b1b;
+            color: whitesmoke;
+        }
+
+        .mode_switch {
+            background-color: whitesmoke;
+            color: #1c1b1b;
+        }
+
+        button {
+            position: absolute;
+            top: 1px;
+            right: 39px;
+            padding: 10px 15px;
+        }
+
+        .mode_switch a {
+            color: crimson;
+        }
+
+        h1 {
+            color: darkgoldenrod;
+            font-family: cursive;
+        }
+
+        h2 {
+            color: yellowgreen;
+            font-family: cursive;
+        }
+
+        a {
+            color: cornflowerblue;
+            font-size: 17px;
+        }
+
+        header {
+            border: groove 10px darkorange;
+        }
+
+        article {
+            border: groove 10px forestgreen;
+            overflow-wrap: break-word;
+        }
+
+            article table {
+                width: 100%;
+                table-layout: fixed;
+            }
+
+            article td {
+                overflow-wrap: break-word;
+            }
+
+        nav {
+            border: 10px groove purple;
+        }
+
+        footer {
+            border: 10px groove cyan;
+        }
+    </style>
+    <title>PersonalWeb</title>
+    <link rel="icon" href="atlas.PNG" type="image/png" />
+</head>
+<body>
+    <header>
+    <h1>Alican Alışır's Personal Web Site</h1>
+</header>
+    <button onclick=" myfunction()">Dark/Light mode</button>
+    <script>
+        function myfunction() {
+            var element = document.body;
+            element.classList.toggle("mode_switch");
+        }
+    </script>
+    <nav>
+        <a href="Alican_PersonalWeb.html">Home Page</a>
+        <a href="resume.html">Resume</a>
+        <a href="classes.html">Classes</a>
+        <a href="projects.html">Projects</a>
+        <a href="books.html">Books</a>
+        <a href="htmlEx.html">HTML Examples</a>
+        <a href="contact.html">Contact</a>
+        <a href="SecondVersion/Example.html">Second Version</a>
+    </nav>
+    <article>
+        <h1>Hello </h1>
+
+
+        <table>
+            <tr>
+                <td>
+                    <img src="lisefoto.PNG" style="color:red" width="200" alt=" Alican Alışır Picture..." title="Alican Alışır" />
+                </td>
+                <td>
+                    <p style="font-size:25px; margin-left:-600px">
+                        I completed my primary school education at 100. Yıl Mustafa Kemal Elementary School, my secondary school education at Şair Nedim Middle School, my high school education at Maçka Teknik Anadolu high school.
+                        In 2024, I was accepted to the İstanbul Atlas University Computer Engineering. I am currently studying as a 3rd year in İstanbul Atlas University.
+                    </p>
+                </td>
+            </tr>
+        </table>
+
+        <h2 >Student</h2>
+    </article>
+    <aside></aside>
+    <footer>
+        <a href=" http://www.atlas.edu.tr" target="_blank">Atlas University</a>
+       
+
+        <p style="color:darkgoldenrod">Copyright ©: <a href="mailto:240508030@st.atlas.edu.tr" target="_blank">Alican Alışır</a></p>
+    </footer>
+
+</body>
+</html>
