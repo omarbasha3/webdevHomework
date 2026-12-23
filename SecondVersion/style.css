@@ -96,11 +96,11 @@ input, select, textarea, button {
 }
 
 video {
-    max-width: 100%;
+    width:350px;
     height: auto;
 }
 
-/* Dark/light mode example */
+
 .mode_switch {
     background-color: white;
     color: #222;
